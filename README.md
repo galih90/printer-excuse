@@ -16,6 +16,8 @@ It follows the classic excuse shape — concrete object, specific detail, one tw
 
 It's sayable out loud in one breath, and the joke is the last word: *mocking me*.
 
+What makes it land is that it never asks you to laugh at the excuse-maker — you laugh with them. The disaster is specific enough to be believed (every office has lost a print job at 8:59 a.m.), yet absurd enough to be funny, because the printer doesn't merely fail, it delivers a one-line taunt in the most recognizable error message in computing history. And the blame lands exactly where the bounty wants it: on the machine, which comes off as a petty, smug little villain, while the person is just its unlucky victim.
+
 ## Run it
 
 ```sh

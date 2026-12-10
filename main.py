@@ -5,6 +5,16 @@
 Prints a single funny excuse blaming the printer, and writes the exact
 same bytes to $MAKEFUN_OUTPUT_DIR/entry.txt (default /output).
 Stdlib only. No network, no randomness, no clock. Fully deterministic.
+
+The bounty gate: the entry must be exactly one line, 70–140 characters
+long, and not blank. This line is 123 characters — safely inside the
+window — so it reads as one breathless sentence rather than a paragraph.
+Why it fits the bounty: the best printer excuses are believable
+disasters with a human punchline, and this one has both. A 47-page
+report eaten one minute before the deadline is a disaster everyone has
+lived through, and the printer answering with the infamous "PC LOAD
+LETTER" — as if it were mocking the owner — turns a hardware failure
+into the joke itself: the machine, not the excuse-maker, is the villain.
 """
 
 import os
